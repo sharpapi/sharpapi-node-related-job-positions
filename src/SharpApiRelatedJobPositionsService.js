@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 
 /**
  * Service for finding related job positions using SharpAPI.com
@@ -10,7 +11,7 @@ class SharpApiRelatedJobPositionsService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-related-job-positions/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -27,7 +28,7 @@ class SharpApiRelatedJobPositionsService extends SharpApiCoreService {
     if (language) data.language = language;
     if (maxQuantity) data.max_quantity = maxQuantity;
 
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.HR_RELATED_JOB_POSITIONS.url, data);
+    const response = await this.makeRequest('POST', '/hr/related_job_positions', data);
     return this.parseStatusUrl(response);
   }
 }
