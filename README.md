@@ -9,6 +9,8 @@
 
 **SharpAPI Related Job Positions** generates a list of related job titles based on a given position. Helps with career path planning, job recommendations, and recruitment strategy.
 
+Learn more about the [Related Job Positions Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-job-positions-generator) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -147,6 +149,12 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 - [@sharpapi/sharpapi-node-related-skills](https://www.npmjs.com/package/@sharpapi/sharpapi-node-related-skills)
 - [@sharpapi/sharpapi-node-job-description](https://www.npmjs.com/package/@sharpapi/sharpapi-node-job-description)
 - [@sharpapi/sharpapi-node-job-positions-database](https://www.npmjs.com/package/@sharpapi/sharpapi-node-job-positions-database)
+
+Related APIs on SharpAPI.com:
+
+- [Job Positions API](https://sharpapi.com/en/catalog/utility/job-positions-api)
+- [Related Skills Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-skills-generator)
+- [Job Description Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/job-description-generator)
 
 ---
 
